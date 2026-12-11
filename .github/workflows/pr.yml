@@ -1,0 +1,25 @@
+name: Flutter CI
+
+on:
+  pull_request:          # any PR, against any branch
+  push:
+    branches: [main]     # only pushes to main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app   # the Flutter project lives in app/
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true            # reuses the Flutter SDK between runs
+
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
