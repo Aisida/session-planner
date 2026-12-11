@@ -1,0 +1,12 @@
+[
+  { "id": "s01", "title": "Opening Keynote: The Future of Flutter", "speaker": "Amara Okafor", "room": "Main Hall", "startTime": "2027-03-15T09:00:00" },
+  { "id": "s02", "title": "State Management Deep Dive", "speaker": "Liam Chen", "room": "Room A", "startTime": "2027-03-15T10:00:00" },
+  { "id": "s03", "title": "Building Accessible Mobile Apps", "speaker": "Sofia Martínez", "room": "Room B", "startTime": "2027-03-15T10:00:00" },
+  { "id": "s04", "title": "Animations That Delight", "speaker": "Kwame Mensah", "room": "Room A", "startTime": "2027-03-15T11:00:00" },
+  { "id": "s05", "title": "Testing Strategies for Flutter", "speaker": "Priya Natarajan", "room": "Room C", "startTime": "2027-03-15T11:00:00" },
+  { "id": "s06", "title": "Offline-First Architecture", "speaker": "Jonas Becker", "room": "Room B", "startTime": "2027-03-15T13:00:00" },
+  { "id": "s07", "title": "Dart Performance Tips", "speaker": "Yuki Tanaka", "room": "Room A", "startTime": "2027-03-15T14:00:00" },
+  { "id": "s08", "title": "Design Systems in Practice", "speaker": "Chloe Dubois", "room": "Room C", "startTime": "2027-03-15T14:00:00" },
+  { "id": "s09", "title": "Shipping to the App Stores", "speaker": "Daniel Adeyemi", "room": "Room B", "startTime": "2027-03-15T15:00:00" },
+  { "id": "s10", "title": "Closing Panel: Lessons Learned", "speaker": "Panel", "room": "Main Hall", "startTime": "2027-03-15T16:00:00" }
+]
